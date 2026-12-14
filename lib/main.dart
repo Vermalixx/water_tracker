@@ -30,9 +30,13 @@ class WaterTrackerPage extends StatefulWidget {
 }
 
 class _WaterTrackerPageState extends State<WaterTrackerPage> {
+  // Сколько стаканов выпито
   int glasses = 0;
+
+  // Цель на день
   final int goal = 8;
 
+  // Добавляем один стакан
   void addGlass() {
     if (glasses < 20) {
       setState(() {
@@ -41,6 +45,7 @@ class _WaterTrackerPageState extends State<WaterTrackerPage> {
     }
   }
 
+  // Убираем один стакан (кнопка «−»)
   void removeGlass() {
     if (glasses > 0) {
       setState(() {
@@ -49,12 +54,14 @@ class _WaterTrackerPageState extends State<WaterTrackerPage> {
     }
   }
 
+  // Сбрасываем счётчик
   void resetDay() {
     setState(() {
       glasses = 0;
     });
   }
 
+  // Текст, который зависит от количества стаканов
   String get message {
     if (glasses == 0) {
       return 'Начни день со стакана воды 💧';
@@ -69,6 +76,7 @@ class _WaterTrackerPageState extends State<WaterTrackerPage> {
 
   @override
   Widget build(BuildContext context) {
+    // Считаем прогресс для полоски
     double progress = glasses / goal;
     if (progress > 1.0) {
       progress = 1.0;
@@ -155,6 +163,7 @@ class _WaterTrackerPageState extends State<WaterTrackerPage> {
                         ),
                       ),
                       const SizedBox(height: 16),
+                      // Рисуем 8 капель: выпитые стаканы становятся синими
                       Wrap(
                         spacing: 8,
                         runSpacing: 8,
@@ -183,6 +192,7 @@ class _WaterTrackerPageState extends State<WaterTrackerPage> {
                   ),
                 ),
                 const SizedBox(height: 24),
+                // Кнопки «−» и «+»
                 Row(
                   children: [
                     Expanded(
