@@ -2,6 +2,8 @@
 
 Практическая работа по теме «Flutter: введение и первый запуск».
 
+![Экран приложения AquaDay](screenshots/aquaday.jpg)
+
 ## Что сделано
 
 - Запускается шаблонное Flutter-приложение.
@@ -22,23 +24,23 @@
 
 1. Установить Flutter SDK, Android Studio и VS Code по инструкции из презентации.
 2. Открыть терминал в папке `water_tracker`.
-3. Если папок `android`, `ios`, `web` ещё нет, выполнить:
-
-   ```bash
-   flutter create . --project-name water_tracker
-   ```
-
-4. Установить зависимости:
+3. Установить зависимости:
 
    ```bash
    flutter pub get
    ```
 
-5. Запустить эмулятор или подключить телефон, затем выполнить:
+4. Запустить эмулятор или подключить телефон, затем выполнить:
 
    ```bash
    flutter run
    ```
+
+Если папки `android`, `ios` или `web` когда-нибудь удалятся, их можно создать заново:
+
+```bash
+flutter create . --project-name water_tracker
+```
 
 ## Как сдать работу в Git
 
@@ -54,3 +56,5 @@ git commit -m "Практическая работа 1: трекер воды Aq
 flutter analyze
 flutter test
 ```
+
+Проект создан и проверен на Flutter 3.50.3 (stable). В этой версии шаблон использует пакет `material_ui` вместо старого импорта `package:flutter/material.dart`, поэтому в `main.dart` подключён именно он.
