@@ -42,6 +42,11 @@
 flutter create . --project-name water_tracker
 ```
 
+## Быстрый запуск
+
+- `run_web.bat` — запуск приложения в Microsoft Edge;
+- `run.bat` — запуск на подключённом Android-телефоне или эмуляторе.
+
 ## Как сдать работу в Git
 
 ```bash
