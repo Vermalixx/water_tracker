@@ -1,6 +1,6 @@
 {
-    "name": "water_tracker",
-    "short_name": "water_tracker",
+    "name": "AquaDay — трекер воды",
+    "short_name": "AquaDay",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",
