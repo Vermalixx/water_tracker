@@ -1,9 +1,4 @@
-# AquaDay — трекер воды
-
-Практическая работа по теме «Flutter: введение и первый запуск».
-
 ![Экран приложения AquaDay](screenshots/aquaday.jpg)
-
 ## Что сделано
 
 - Запускается шаблонное Flutter-приложение.
@@ -20,46 +15,4 @@
   - кнопка сброса дня;
   - мотивирующие сообщения.
 
-## Как запустить
 
-1. Установить Flutter SDK, Android Studio и VS Code по инструкции из презентации.
-2. Открыть терминал в папке `water_tracker`.
-3. Установить зависимости:
-
-   ```bash
-   flutter pub get
-   ```
-
-4. Запустить эмулятор или подключить телефон, затем выполнить:
-
-   ```bash
-   flutter run
-   ```
-
-Если папки `android`, `ios` или `web` когда-нибудь удалятся, их можно создать заново:
-
-```bash
-flutter create . --project-name water_tracker
-```
-
-## Быстрый запуск
-
-- `run_web.bat` — запуск приложения в Microsoft Edge;
-- `run.bat` — запуск на подключённом Android-телефоне или эмуляторе.
-
-## Как сдать работу в Git
-
-```bash
-git init
-git add .
-git commit -m "Практическая работа 1: трекер воды AquaDay"
-```
-
-## Проверка кода
-
-```bash
-flutter analyze
-flutter test
-```
-
-Проект создан и проверен на Flutter 3.50.3 (stable). В этой версии шаблон использует пакет `material_ui` вместо старого импорта `package:flutter/material.dart`, поэтому в `main.dart` подключён именно он.
